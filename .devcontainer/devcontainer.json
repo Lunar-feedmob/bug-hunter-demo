@@ -1,0 +1,10 @@
+﻿{
+  "name": "bug-hunter-demo",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "20"
+    }
+  },
+  "postCreateCommand": "set -e && sudo apt-get update && sudo apt-get install -y tmux && npm install -g @openai/codex && echo DEVCONTAINER_READY"
+}
